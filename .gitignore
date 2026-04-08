@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Build
+dist/
+build/
+target/
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+.nb-gradle/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.lerna-debug.log*
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
